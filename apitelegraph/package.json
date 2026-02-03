@@ -1,0 +1,18 @@
+{
+  "name": "telegraph-hello-world",
+  "version": "1.0.0",
+  "description": "A simple Node.js app that publishes Hello World to Telegraph",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "publish-bitchat": "node bitchat-publisher.js",
+    "publish-text": "node bitchat-publisher.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0"
+  },
+  "keywords": ["telegraph", "api", "nodejs", "publishing"],
+  "author": "",
+  "license": "MIT"
+}
